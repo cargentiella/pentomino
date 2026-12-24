@@ -245,23 +245,23 @@ link:media/solution/s_s_3x3x10.txt[s_s_3x3x10.txt]
 ロの字型
 
 
-==== tube 9x3x3
+==== tube 5x3x5
 
 * model
 +
-image::media/model/s_t_9x3x3.png[s_t_9x3x3.png]
+image::media/model/s_t_5x3x5.png[s_t_5x3x5.png]
 
 * results
 +
 [cols="2*", options="header"]
 |===
 | total | uniq
-| 24    | 3
+| 1488  | 186
 |===
 
 * output
 +
-link:media/solution/s_t_9x3x3.txt[s_t_9x3x3.txt]
+link:media/solution/s_t_5x3x5.txt[s_t_5x3x5.txt]
 
 
 ==== tube 7x5x3
@@ -283,20 +283,20 @@ image::media/model/s_t_7x5x3.png[s_t_7x5x3.png]
 link:media/solution/s_t_7x5x3.txt[s_t_7x5x3.txt]
 
 
-==== tube 5x3x5
+==== tube 9x3x3
 
 * model
 +
-image::media/model/s_t_5x3x5.png[s_t_5x3x5.png]
+image::media/model/s_t_9x3x3.png[s_t_9x3x3.png]
 
 * results
 +
 [cols="2*", options="header"]
 |===
 | total | uniq
-| 1488  | 186
+| 24    | 3
 |===
 
 * output
 +
-link:media/solution/s_t_5x3x5.txt[s_t_5x3x5.txt]
+link:media/solution/s_t_9x3x3.txt[s_t_9x3x3.txt]
