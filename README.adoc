@@ -266,7 +266,7 @@ image::docs/stairs_4x5x5.jpg[4x5x5]
 
 * output
 +
-link:./solid_stairs_6x4x4.txt[solid_stairs_6x4x4.txt]
+link:./solid_stairs_4x5x5.txt[solid_stairs_4x5x5.txt]
 
 
 ==== stairs_6x4x4

@@ -1,0 +1,19 @@
+{% load static %}
+
+<div class="col mb-5">
+    <div class="card h-100">
+        <img class="card-img-top" src="{% static 'graphic/images/p_s_8x8.png' %}" alt="..." />
+        <div class="card-body p-4">
+            <div class="text-center">
+                <h5 class="fw-bolder">Square</h5>
+                <div class="d-flex justify-content-center small text-warning mb-2">
+                    <div class="bi-app"></div>
+                </div>
+                8 x 8
+            </div>
+        </div>
+        <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+            <div class="text-center"><a class="btn btn-outline-dark mt-auto" href="{% url 'graph' %}?geometry=p&shape=s&size=8x8">View graph</a></div>
+        </div>
+    </div>
+</div>

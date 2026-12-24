@@ -129,13 +129,13 @@ dmypy.json
 .pyre/
 
 # Django
-/media/*
-!/media/.gitkeep
+#/media/*
+#!/media/.gitkeep
 
-/static/*
-!/static/.gitkeep
+#/static/*
+#!/static/.gitkeep
 
-static/
+#static/
 
 # Pentomino Plot
 /plane_rectangle_3x20/*

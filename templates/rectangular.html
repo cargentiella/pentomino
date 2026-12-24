@@ -1,0 +1,53 @@
+{% load static %}
+
+<div class="col mb-5">
+    <div class="card h-100">
+        <img class="card-img-top" src="{% static 'graphic/images/s_r_5x4x3.png' %}" alt="..." />
+        <div class="card-body p-4">
+            <div class="text-center">
+                <h5 class="fw-bolder">Rectangular</h5>
+                <div class="d-flex justify-content-center small text-warning mb-2">
+                    <div class="bi-box"></div>
+                </div>
+                5 x 4 x 3
+            </div>
+        </div>
+        <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+            <div class="text-center"><a class="btn btn-outline-dark mt-auto" href="{% url 'graph' %}?geometry=s&shape=r&size=5x4x3">View graph</a></div>
+        </div>
+    </div>
+</div>
+<div class="col mb-5">
+    <div class="card h-100">
+        <img class="card-img-top" src="{% static 'graphic/images/s_r_6x5x2.png' %}" alt="..." />
+        <div class="card-body p-4">
+            <div class="text-center">
+                <h5 class="fw-bolder">Rectangular</h5>
+                <div class="d-flex justify-content-center small text-warning mb-2">
+                    <div class="bi-box"></div>
+                </div>
+                6 x 5 x 2
+            </div>
+        </div>
+        <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+            <div class="text-center"><a class="btn btn-outline-dark mt-auto" href="{% url 'graph' %}?geometry=s&shape=r&size=6x5x2">View graph</a></div>
+        </div>
+    </div>
+</div>
+<div class="col mb-5">
+    <div class="card h-100">
+        <img class="card-img-top" src="{% static 'graphic/images/s_r_10x3x2.png' %}" alt="..." />
+        <div class="card-body p-4">
+            <div class="text-center">
+                <h5 class="fw-bolder">Rectangular</h5>
+                <div class="d-flex justify-content-center small text-warning mb-2">
+                    <div class="bi-box"></div>
+                </div>
+                10 x 3 x 2
+            </div>
+        </div>
+        <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+            <div class="text-center"><a class="btn btn-outline-dark mt-auto" href="{% url 'graph' %}?geometry=s&shape=r&size=10x3x2">View graph</a></div>
+        </div>
+    </div>
+</div>
