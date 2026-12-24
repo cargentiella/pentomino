@@ -47,151 +47,62 @@ a pentomino is a polyomino of order 5, that is, a polygon in the plane made of 5
 
 == SOLID
 
-=== Rectangular
-
-直方体
-
-
-==== rectangular 5x4x3
-
-* results
-+
-[cols="2*", options="header"]
+.solid solutions
+[cols="5*", options="header"]
 |===
-| total | uniq
-| 31520 | 3940
+| shape | size | total | uniq | file
+
+| rectangular
+| 5x4x3
+| 31520
+| 3940
+| link:media/solution/s_r_5x4x3.txt[s_r_5x4x3.txt]
+
+| rectangular
+| 6x5x2
+| 2112
+| 264
+| link:media/solution/s_r_6x5x2.txt[s_r_6x5x2.txt]
+
+| rectangular
+| 10x3x2
+| 96
+| 12
+| link:media/solution/s_r_10x3x2.txt[s_r_10x3x2.txt]
+
+| stair
+| 5x5x4
+| 548
+| 137
+| link:media/solution/s_s_5x5x4.txt[s_s_5x5x4.txt]
+
+| stair
+| 4x4x6
+| 1116
+| 279
+| link:media/solution/s_s_4x4x6.txt[s_s_4x4x6.txt]
+
+| stair
+| 3x3x10
+| 36
+| 9
+| link:media/solution/s_s_3x3x10.txt[s_s_3x3x10.txt]
+
+| tube
+| 5x3x5
+| 1488
+| 186
+| link:media/solution/s_t_5x3x5.txt[s_t_5x3x5.txt]
+
+| tube
+| 7x5x3
+| 8
+| 1
+| link:media/solution/s_t_7x5x3.txt[s_t_7x5x3.txt]
+
+| tube
+| 9x3x3
+| 24
+| 3
+| link:media/solution/s_t_9x3x3.txt[s_t_9x3x3.txt]
 |===
-
-* output
-+
-link:media/solution/s_r_5x4x3.txt[s_r_5x4x3.txt]
-
-
-==== rectangular 6x5x2
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 2112  | 264
-|===
-
-* output
-+
-link:media/solution/s_r_6x5x2.txt[s_r_6x5x2.txt]
-
-
-==== rectangular 10x3x2
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 96    | 12
-|===
-
-* output
-+
-link:media/solution/s_r_10x3x2.txt[s_r_10x3x2.txt]
-
-
-=== Stairs
-
-階段型
-
-
-==== stairs 5x5x4
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 548   | 137
-|===
-
-* output
-+
-link:media/solution/s_s_5x5x4.txt[s_s_5x5x4.txt]
-
-
-==== stairs 4x4x6
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 1116  | 279
-|===
-
-* output
-+
-link:media/solution/s_s_4x4x6.txt[s_s_4x4x6.txt]
-
-
-==== stairs 3x3x10
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 36    | 9
-|===
-
-* output
-+
-link:media/solution/s_s_3x3x10.txt[s_s_3x3x10.txt]
-
-
-=== Tube
-
-ロの字型
-
-
-==== tube 5x3x5
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 1488  | 186
-|===
-
-* output
-+
-link:media/solution/s_t_5x3x5.txt[s_t_5x3x5.txt]
-
-
-==== tube 7x5x3
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 8     | 1
-|===
-
-* output
-+
-link:media/solution/s_t_7x5x3.txt[s_t_7x5x3.txt]
-
-
-==== tube 9x3x3
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 24    | 3
-|===
-
-* output
-+
-link:media/solution/s_t_9x3x3.txt[s_t_9x3x3.txt]
