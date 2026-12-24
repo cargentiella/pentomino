@@ -6,40 +6,56 @@
 a pentomino is a polyomino of order 5, that is, a polygon in the plane made of 5 equal-sized squares connected edge-to-edge.
 
 
-== Solution PLANE
-
-平面
-
+== PLANE
 
 === Rectangle
 
 長方形
 
 
-==== rectangle_3x20
+==== rectangle 10x6
 
 * example
 +
-image::docs/rectangle_3x20.jpg[3x20]
+image::media/model/p_r_10x6.png[p_r_10x6.png]
 
-* results
+* model
 +
 [cols="2*", options="header"]
 |===
 | total | uniq
-| 8     | 2
+| 9356  | 2339
 |===
 
 * output
 +
-link:./plane_rectangle_3x20.txt[plane_rectangle_3x20.txt]
+link:media/solution/p_r_10x6.txt[p_r_10x6.txt]
 
 
-==== rectangle_4x15
+==== rectangle 12x5
 
 * example
 +
-image::docs/rectangle_4x15.jpg[4x15]
+image::media/model/p_r_12x5.png[p_r_12x5.png]
+
+* model
++
+[cols="2*", options="header"]
+|===
+| total | uniq
+| 4040  | 1010
+|===
+
+* output
++
+link:media/solution/p_r_12x5.txt[p_r_12x5.txt]
+
+
+==== rectangle 15x4
+
+* model
++
+image::media/model/p_r_15x4.png[p_r_15x4.png]
 
 * results
 +
@@ -51,45 +67,26 @@ image::docs/rectangle_4x15.jpg[4x15]
 
 * output
 +
-link:./plane_rectangle_4x15.txt[plane_rectangle_4x15.txt]
+link:media/solution/p_r_15x4.txt[p_r_15x4.txt]
 
 
-==== rectangle_5x12
+==== rectangle 20x3
 
-* example
+* model
 +
-image::docs/rectangle_5x12.jpg[5x12]
+image::media/model/p_r_20x3.png[p_r_20x3.png]
 
 * results
 +
 [cols="2*", options="header"]
 |===
 | total | uniq
-| 4040  | 1010
+| 8     | 2
 |===
 
 * output
 +
-link:./plane_rectangle_5x12.txt[plane_rectangle_5x12.txt]
-
-
-==== rectangle_6x10
-
-* example
-+
-image::docs/rectangle_6x10.jpg[6x10]
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 9356  | 2339
-|===
-
-* output
-+
-link:./plane_rectangle_6x10.txt[plane_rectangle_6x10.txt]
+link:media/solution/p_r_20x3.txt[p_r_20x3.txt]
 
 
 === Square
@@ -97,11 +94,11 @@ link:./plane_rectangle_6x10.txt[plane_rectangle_6x10.txt]
 正方形
 
 
-==== square_8x8
+==== square 8x8
 
-* example
+* model
 +
-image::docs/square_8x8.jpg[8x8]
+image::media/model/p_s_8x8.png[p_s_8x8.png]
 
 * results
 +
@@ -113,62 +110,22 @@ image::docs/square_8x8.jpg[8x8]
 
 * output
 +
-link:./plane_square_8x8.txt[plane_square_8x8.txt]
+link:media/solution/p_s_8x8.txt[p_s_8x8.txt]
 
 
-== Solution SOLID
 
-立体
-
+== SOLID
 
 === Rectangular
 
 直方体
 
 
-==== rectangular_2x3x10
+==== rectangular 5x4x3
 
-* example
+* model
 +
-image::docs/rectangular_2x3x10.jpg[2x3x10]
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 96    | 12
-|===
-
-* output
-+
-link:./solid_rectangular_2x3x10.txt[solid_rectangular_2x3x10.txt]
-
-
-==== rectangular_2x5x6
-
-* example
-+
-image::docs/rectangular_2x5x6.jpg[2x5x6]
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 2112  | 264
-|===
-
-* output
-+
-link:./solid_rectangular_2x5x6.txt[solid_rectangular_2x5x6.txt]
-
-
-==== rectangular_3x4x5
-
-* example
-+
-image::docs/rectangular_3x4x5.jpg[3x4x5]
+image::media/model/s_r_5x4x3.png[s_r_5x4x3.png]
 
 * results
 +
@@ -180,69 +137,45 @@ image::docs/rectangular_3x4x5.jpg[3x4x5]
 
 * output
 +
-link:./solid_rectangular_3x4x5.txt[solid_rectangular_3x4x5.txt]
+link:media/solution/s_r_5x4x3.txt[s_r_5x4x3.txt]
 
 
-=== Hollow
+==== rectangular 6x5x2
 
-ロの字型
-
-
-==== hollow_3x3x9
-
-* example
+* model
 +
-image::docs/hollow_3x3x9.jpg[3x3x9]
+image::media/model/s_r_6x5x2.png[s_r_6x5x2.png]
 
 * results
 +
 [cols="2*", options="header"]
 |===
 | total | uniq
-| 24    | 3
+| 2112  | 264
 |===
 
 * output
 +
-link:./solid_hollow_3x3x9.txt[solid_hollow_3x3x9.txt]
+link:media/solution/s_r_6x5x2.txt[s_r_6x5x2.txt]
 
 
-==== hollow_3x5x7
+==== rectangular 10x3x2
 
-* example
+* model
 +
-image::docs/hollow_3x5x7.jpg[3x5x7]
+image::media/model/s_r_10x3x2.png[10x3x2]
 
 * results
 +
 [cols="2*", options="header"]
 |===
 | total | uniq
-| 8     | 1
+| 96    | 12
 |===
 
 * output
 +
-link:./solid_hollow_3x5x7.txt[solid_hollow_3x5x7.txt]
-
-
-==== hollow_5x3x5
-
-* example
-+
-image::docs/hollow_5x3x5.jpg[5x3x5]
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 1488  | 186
-|===
-
-* output
-+
-link:./solid_hollow_5x3x5.txt[solid_hollow_5x3x5.txt]
+link:media/solution/s_r_10x3x2.txt[s_r_10x3x2.txt]
 
 
 === Stairs
@@ -250,11 +183,11 @@ link:./solid_hollow_5x3x5.txt[solid_hollow_5x3x5.txt]
 階段型
 
 
-==== stairs_4x5x5
+==== stairs 5x5x4
 
-* example
+* model
 +
-image::docs/stairs_4x5x5.jpg[4x5x5]
+image::media/model/s_s_5x5x4.png[s_s_5x5x4.png]
 
 * results
 +
@@ -266,14 +199,14 @@ image::docs/stairs_4x5x5.jpg[4x5x5]
 
 * output
 +
-link:./solid_stairs_4x5x5.txt[solid_stairs_4x5x5.txt]
+link:media/solution/s_s_5x5x4.txt[s_s_5x5x4.txt]
 
 
-==== stairs_6x4x4
+==== stairs 4x4x6
 
-* example
+* model
 +
-image::docs/stairs_6x4x4.jpg[6x4x4]
+image::media/model/s_s_4x4x6.png[s_s_4x4x6.png]
 
 * results
 +
@@ -285,14 +218,14 @@ image::docs/stairs_6x4x4.jpg[6x4x4]
 
 * output
 +
-link:./solid_stairs_6x4x4.txt[solid_stairs_6x4x4.txt]
+link:media/solution/s_s_4x4x6.txt[s_s_4x4x6.txt]
 
 
-==== stairs_10x3x3
+==== stairs 3x3x10
 
-* example
+* model
 +
-image::docs/stairs_10x3x3.jpg[10x3x3]
+image::media/model/s_s_3x3x10.png[s_s_3x3x10.png]
 
 * results
 +
@@ -304,4 +237,66 @@ image::docs/stairs_10x3x3.jpg[10x3x3]
 
 * output
 +
-link:./solid_stairs_10x3x3.txt[solid_stairs_10x3x3.txt]
+link:media/solution/s_s_3x3x10.txt[s_s_3x3x10.txt]
+
+
+=== Tube
+
+ロの字型
+
+
+==== tube 9x3x3
+
+* model
++
+image::media/model/s_t_9x3x3.png[s_t_9x3x3.png]
+
+* results
++
+[cols="2*", options="header"]
+|===
+| total | uniq
+| 24    | 3
+|===
+
+* output
++
+link:media/solution/s_t_9x3x3.txt[s_t_9x3x3.txt]
+
+
+==== tube 7x5x3
+
+* model
++
+image::media/model/s_t_7x5x3.png[s_t_7x5x3.png]
+
+* results
++
+[cols="2*", options="header"]
+|===
+| total | uniq
+| 8     | 1
+|===
+
+* output
++
+link:media/solution/s_t_7x5x3.txt[s_t_7x5x3.txt]
+
+
+==== tube 5x3x5
+
+* model
++
+image::media/model/s_t_5x3x5.png[s_t_5x3x5.png]
+
+* results
++
+[cols="2*", options="header"]
+|===
+| total | uniq
+| 1488  | 186
+|===
+
+* output
++
+link:media/solution/s_t_5x3x5.txt[s_t_5x3x5.txt]
