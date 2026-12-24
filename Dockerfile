@@ -1,9 +1,11 @@
 FROM python:3.13
 
-RUN mkdir /code
-WORKDIR /code
-ADD . /code
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
 
-RUN pip install -r requirements.txt
+WORKDIR /app
 
-ENTRYPOINT ["python", "manage.py", "runserver"]
+COPY . .
+RUN pip install --no-cache-dir -r requirements.txt
+
+CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]
