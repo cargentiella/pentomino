@@ -39,7 +39,7 @@ def make_model(geometry, shape, size):
     fig.subplots_adjust(left=0, right=1, bottom=0, top=adjust_top)
     ax.voxels(voxels, facecolors=colors)
 
-    file = os.path.join(settings.BASE_DIR, "graphic", "static", "graphic", "images", f"{geometry}_{shape}_{size}.png")
+    file = os.path.join(settings.BASE_DIR, "media", "model", f"{geometry}_{shape}_{size}.png")
     fig.savefig(file, format='png')
 
 
