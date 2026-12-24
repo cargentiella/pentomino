@@ -129,37 +129,12 @@ dmypy.json
 .pyre/
 
 # Django
-#/media/*
-#!/media/.gitkeep
+/media/model/*
+!/media/model/.gitkeep
 
-#/static/*
-#!/static/.gitkeep
-
+/static/*
+!/static/.gitkeep
 #static/
 
-# Pentomino Plot
-/plane_rectangle_3x20/*
-/plane_rectangle_4x15/*
-/plane_rectangle_5x12/*
-/plane_rectangle_6x10/*
-/plane_square_8x8/*
-/solid_hollow_3x3x9/*
-/solid_hollow_3x5x7/*
-/solid_hollow_5x3x5/*
-/solid_rectangular_2x3x10/*
-/solid_rectangular_2x5x6/*
-/solid_rectangular_3x4x5_f/*
-/solid_rectangular_3x4x5_i/*
-/solid_rectangular_3x4x5_l/*
-/solid_rectangular_3x4x5_n/*
-/solid_rectangular_3x4x5_p/*
-/solid_rectangular_3x4x5_t/*
-/solid_rectangular_3x4x5_u/*
-/solid_rectangular_3x4x5_v/*
-/solid_rectangular_3x4x5_w/*
-/solid_rectangular_3x4x5_x/*
-/solid_rectangular_3x4x5_y/*
-/solid_rectangular_3x4x5_z/*
-/solid_stairs_4x5x5/*
-/solid_stairs_6x4x4/*
-/solid_stairs_10x3x3/*
+# Git
+.git

@@ -15,11 +15,7 @@ a pentomino is a polyomino of order 5, that is, a polygon in the plane made of 5
 
 ==== rectangle 10x6
 
-* example
-+
-image::media/model/p_r_10x6.png[p_r_10x6.png]
-
-* model
+* results
 +
 [cols="2*", options="header"]
 |===
@@ -34,11 +30,7 @@ link:media/solution/p_r_10x6.txt[p_r_10x6.txt]
 
 ==== rectangle 12x5
 
-* example
-+
-image::media/model/p_r_12x5.png[p_r_12x5.png]
-
-* model
+* results
 +
 [cols="2*", options="header"]
 |===
@@ -52,10 +44,6 @@ link:media/solution/p_r_12x5.txt[p_r_12x5.txt]
 
 
 ==== rectangle 15x4
-
-* model
-+
-image::media/model/p_r_15x4.png[p_r_15x4.png]
 
 * results
 +
@@ -71,10 +59,6 @@ link:media/solution/p_r_15x4.txt[p_r_15x4.txt]
 
 
 ==== rectangle 20x3
-
-* model
-+
-image::media/model/p_r_20x3.png[p_r_20x3.png]
 
 * results
 +
@@ -95,10 +79,6 @@ link:media/solution/p_r_20x3.txt[p_r_20x3.txt]
 
 
 ==== square 8x8
-
-* model
-+
-image::media/model/p_s_8x8.png[p_s_8x8.png]
 
 * results
 +
@@ -123,10 +103,6 @@ link:media/solution/p_s_8x8.txt[p_s_8x8.txt]
 
 ==== rectangular 5x4x3
 
-* model
-+
-image::media/model/s_r_5x4x3.png[s_r_5x4x3.png]
-
 * results
 +
 [cols="2*", options="header"]
@@ -142,10 +118,6 @@ link:media/solution/s_r_5x4x3.txt[s_r_5x4x3.txt]
 
 ==== rectangular 6x5x2
 
-* model
-+
-image::media/model/s_r_6x5x2.png[s_r_6x5x2.png]
-
 * results
 +
 [cols="2*", options="header"]
@@ -160,10 +132,6 @@ link:media/solution/s_r_6x5x2.txt[s_r_6x5x2.txt]
 
 
 ==== rectangular 10x3x2
-
-* model
-+
-image::media/model/s_r_10x3x2.png[10x3x2]
 
 * results
 +
@@ -185,10 +153,6 @@ link:media/solution/s_r_10x3x2.txt[s_r_10x3x2.txt]
 
 ==== stairs 5x5x4
 
-* model
-+
-image::media/model/s_s_5x5x4.png[s_s_5x5x4.png]
-
 * results
 +
 [cols="2*", options="header"]
@@ -204,10 +168,6 @@ link:media/solution/s_s_5x5x4.txt[s_s_5x5x4.txt]
 
 ==== stairs 4x4x6
 
-* model
-+
-image::media/model/s_s_4x4x6.png[s_s_4x4x6.png]
-
 * results
 +
 [cols="2*", options="header"]
@@ -222,10 +182,6 @@ link:media/solution/s_s_4x4x6.txt[s_s_4x4x6.txt]
 
 
 ==== stairs 3x3x10
-
-* model
-+
-image::media/model/s_s_3x3x10.png[s_s_3x3x10.png]
 
 * results
 +
@@ -247,10 +203,6 @@ link:media/solution/s_s_3x3x10.txt[s_s_3x3x10.txt]
 
 ==== tube 5x3x5
 
-* model
-+
-image::media/model/s_t_5x3x5.png[s_t_5x3x5.png]
-
 * results
 +
 [cols="2*", options="header"]
@@ -266,10 +218,6 @@ link:media/solution/s_t_5x3x5.txt[s_t_5x3x5.txt]
 
 ==== tube 7x5x3
 
-* model
-+
-image::media/model/s_t_7x5x3.png[s_t_7x5x3.png]
-
 * results
 +
 [cols="2*", options="header"]
@@ -284,10 +232,6 @@ link:media/solution/s_t_7x5x3.txt[s_t_7x5x3.txt]
 
 
 ==== tube 9x3x3
-
-* model
-+
-image::media/model/s_t_9x3x3.png[s_t_9x3x3.png]
 
 * results
 +
