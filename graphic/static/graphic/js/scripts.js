@@ -8,6 +8,7 @@ function setFormDisabled(isDisabled) {
   const targetIds = [
     'solution-selial-number',
     'solution-selial-range',
+    'solution-button',  
   ];
 
   targetIds.forEach((id) => {
@@ -166,5 +167,9 @@ document.addEventListener('DOMContentLoaded', () => {
     loadMovie(Number(solutionNumber.value));
   });
 
-  loadImage(Number(solutionNumber.value));
+  if (solutionNumber.value != 0) {
+    loadImage(Number(solutionNumber.value));
+  } else {
+    setFormDisabled(true);
+  }
 });

@@ -8,90 +8,41 @@ a pentomino is a polyomino of order 5, that is, a polygon in the plane made of 5
 
 == PLANE
 
-=== Rectangle
-
-長方形
-
-
-==== rectangle 10x6
-
-* results
-+
-[cols="2*", options="header"]
+.plane solutions
+[cols="5*", options="header"]
 |===
-| total | uniq
-| 9356  | 2339
+| shape | size | total | uniq | file
+
+| rectangle
+| 10x6
+| 9356
+| 2339
+| link:media/solution/p_r_10x6.txt[p_r_10x6.txt]
+
+| rectangle
+| 12x5
+| 4040
+| 1010
+| link:media/solution/p_r_12x5.txt[p_r_12x5.txt]
+
+| rectangle
+| 15x4
+| 1472
+| 368
+| link:media/solution/p_r_15x4.txt[p_r_15x4.txt]
+
+| rectangle
+| 20x3
+| 8
+| 2
+| link:media/solution/p_r_20x3.txt[p_r_20x3.txt]
+
+| square
+| 8x8
+| 520
+| 65
+| link:media/solution/p_s_8x8.txt[p_s_8x8.txt]
 |===
-
-* output
-+
-link:media/solution/p_r_10x6.txt[p_r_10x6.txt]
-
-
-==== rectangle 12x5
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 4040  | 1010
-|===
-
-* output
-+
-link:media/solution/p_r_12x5.txt[p_r_12x5.txt]
-
-
-==== rectangle 15x4
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 1472  | 368
-|===
-
-* output
-+
-link:media/solution/p_r_15x4.txt[p_r_15x4.txt]
-
-
-==== rectangle 20x3
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 8     | 2
-|===
-
-* output
-+
-link:media/solution/p_r_20x3.txt[p_r_20x3.txt]
-
-
-=== Square
-
-正方形
-
-
-==== square 8x8
-
-* results
-+
-[cols="2*", options="header"]
-|===
-| total | uniq
-| 520   | 65
-|===
-
-* output
-+
-link:media/solution/p_s_8x8.txt[p_s_8x8.txt]
-
 
 
 == SOLID

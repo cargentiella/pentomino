@@ -41,7 +41,10 @@ NUM_OF_SOLUTIONS = {
     's_s_5x5x4.txt': 548,
     's_s_4x4x6.txt': 1116,
     's_s_3x3x10.txt': 36,
-    's_t_9x3x3.txt': 24,
+    's_t_4x4x5.txt': 0,
     's_t_5x3x5.txt': 1488,
+    's_t_6x6x3.txt': 0,
     's_t_7x5x3.txt': 8,
+    's_t_8x4x3.txt': 0,
+    's_t_9x3x3.txt': 24,
 }

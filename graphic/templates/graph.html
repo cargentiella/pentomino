@@ -13,13 +13,13 @@
                 <div class="small mb-1">GEOMETRY - {{ geometry | capfirst }}</div>
                 <h1 class="display-5 fw-bolder">{{ shape | capfirst }} {{ size|join:" " }}</h1>
                 <div class="fs-5 mb-5">
-                    <span>Solution: 1 - {{ count }}</span>
+                    <span>Solution: {% if count != 0 %}1 - {{ count }}{% else %}0{% endif %}</span>
                 </div>
                 <p class="lead" id="solution-description" style="overflow-wrap: anywhere;">Pattern</p>
                 <input type="range" class="form-range" min="1" max="{{ count }}" id="solution-selial-range" value="1">
                 <div class="d-flex">
                     <input id="solution-file" type="hidden" value="{{ MEDIA_URL }}solution/{{ file }}" />
-                    <input class="form-control text-center me-3" min="1" max="{{ count }}" id="solution-selial-number" type="number" value="1" style="max-width: 5rem" />
+                    <input class="form-control text-center me-3" min="1" max="{{ count }}" id="solution-selial-number" type="number" value="{% if count != 0 %}1{% else %}0{% endif %}" style="max-width: 5rem" />
                     <button class="btn btn-outline-dark flex-shrink-0" id="solution-button" type="button">
                         <i class="bi-camera-video me-1"></i>
                         Demonstrate
