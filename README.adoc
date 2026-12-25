@@ -89,16 +89,34 @@ a pentomino is a polyomino of order 5, that is, a polygon in the plane made of 5
 | link:media/solution/s_s_3x3x10.txt[s_s_3x3x10.txt]
 
 | tube
+| 4x4x5
+| 0
+| 0
+| link:media/solution/s_t_4x4x5.txt[s_t_4x4x5.txt]
+
+| tube
 | 5x3x5
 | 1488
 | 186
 | link:media/solution/s_t_5x3x5.txt[s_t_5x3x5.txt]
 
 | tube
+| 6x6x3
+| 0
+| 0
+| link:media/solution/s_t_6x6x3.txt[s_t_6x6x3.txt]
+
+| tube
 | 7x5x3
 | 8
 | 1
 | link:media/solution/s_t_7x5x3.txt[s_t_7x5x3.txt]
+
+| tube
+| 8x4x3
+| 0
+| 0
+| link:media/solution/s_t_8x4x3.txt[s_t_8x4x3.txt]
 
 | tube
 | 9x3x3
