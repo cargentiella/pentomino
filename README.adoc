@@ -132,7 +132,7 @@ Pentominoes can be arranged into various shapes, each with numerous solution pat
 
 == Usage
 
-This application supports running on a local Python environment or with Docker Compose.
+A graphic application that visualizes pentomino solutions, supporting execution in a local Python environment or via Docker Compose.
 
 === Python
 
