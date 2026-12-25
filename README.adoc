@@ -144,7 +144,7 @@ python3 -m pip install -r requirements.txt
 ----
 
 2. Set environment variables
-
++
 .Environment Variables
 [cols="2*", options="header"]
 |===
