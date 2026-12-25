@@ -194,7 +194,7 @@ python3 manage.py runserver
 === Docker compose
 
 1. Create a .env file and set the environment variables.
-
++
 .Environment Variables
 [cols="2*", options="header"]
 |===
@@ -210,7 +210,7 @@ python3 manage.py runserver
 | Allowed hostnames or IP addresses
 |===
 
-1. Run `start.sh`
+2. Run `start.sh`
 +
 [source,bash]
 ----
