@@ -193,6 +193,23 @@ python3 manage.py runserver
 
 === Docker compose
 
+1. Create a .env file and set the environment variables.
+
+.Environment Variables
+[cols="2*", options="header"]
+|===
+| Key | Value
+
+| DEBUG
+| True / False
+
+| SECRET_KEY
+| Ddjango project secret key
+
+| ALLOWED_HOSTS
+| Allowed hostnames or IP addresses
+|===
+
 1. Run `start.sh`
 +
 [source,bash]
